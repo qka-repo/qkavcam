@@ -1,0 +1,21 @@
+Origin: CHMP4 Repo
+Label: CHMP4 Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Date: Fri, 17 Jul 2026 00:36:27 +0000
+Architectures: iphoneos-arm64
+Components: main
+Description: Sileo source for CHMP4 tweak
+MD5Sum:
+ 31f509c1bfdd31f34c51c11585a989ea 451 Packages
+ fdac41947d3459dff2b7c7ad40676195 350 Packages.gz
+ 03adbd03e1961f26568f26f7256775da 383 Packages.bz2
+SHA1:
+ 193531eb37bec31bac16bd9ab9ff61c969b9edbd 451 Packages
+ fadcab72caf555d2c14196c8d250de3495bd32b9 350 Packages.gz
+ d3317810e433e1be8a286d6d8e06b2b30e6607fd 383 Packages.bz2
+SHA256:
+ 6aed60bbdf8df341eac42916eae0795559ea19b4ae242a1e28bac784bfa74014 451 Packages
+ 1e08fa600731f9a94017e07bf84ab57676018b9ecec942c67c365204b154d5de 350 Packages.gz
+ c34c91ac60d72acbe68f962c28eab8f66ee830dfbd6ecd0f4b9076dbb9aa4b7e 383 Packages.bz2
